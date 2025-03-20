@@ -1,0 +1,1 @@
+Design a sorting machine with  non-hazardous design,portable,light weight,cost effective,operating at a high speed,sorting efficiently with low power consumption  that should be able to sort the items atleast into 4 categories
