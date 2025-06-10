@@ -1,5 +1,5 @@
 ## Circuit diagram
-![image](https://github.com/user-attachments/assets/c124f8db-a8c9-42b3-b28a-81a5e7fb972c)
+![image](https://github.com/user-attachments/assets/6beb8652-a3ee-4c0d-a7e1-e0829f4af8fc)
 ## 2D sketches
 ![image](https://github.com/user-attachments/assets/f3d8f974-a52e-4065-a14d-e06339668b8b)
 ![image](https://github.com/user-attachments/assets/8c7caa5b-9b4b-43a8-8aa7-d8dae40614d0)
