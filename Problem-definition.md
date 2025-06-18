@@ -19,8 +19,21 @@ Questions based on need statement
 | 15 | Can the machine detect and handle foreign or defective objects? | Yes, it includes a "Foreign Object & Defect Detection". |       | yes                                       |            |
 
 
-![Screenshot 2025-05-12 215140](https://github.com/user-attachments/assets/79b3fc6e-5b8d-4836-a3f5-890330667995)
+
 
 Problem definition
 
-![Screenshot 2025-05-12 215203](https://github.com/user-attachments/assets/51c46287-656c-403e-9717-07d7f07f0be8)
+Problem Definition 1.1
+
+Design a semiautomatic sorting machine which should be user friendly, portable, cost effective and sorting efficiently
+ with less power consumption.
+
+Problem Definition 1.2
+
+Design a semiautomatic sorting machine which should be user friendly, portable, cost effective and sorting efficiently with low power consumption.The machine should have the weight less than 3KGwith dimensions of 2ft*1.5ft*1ft and sorting at least with a speed of 5 objects per minute and the cost of the machine should be less than Rs. 4000.
+
+Problem Definition 1.3
+
+Design a semiautomatic sorting machine which should be user friendly, portable, cost effective and sorting efficiently with low power consumption.  The machine should have the weight less than 3KG with dimensions of 2ft*1.5ft*1ft						
+ and sorting at least with a speed of 5 objects per minute and the cost should be less than Rs.4000.  The sorting machine should be designed in such a way that it first detect the item, then sort the detected item, after sorting the items are placed  						
+at appropriate destination and indicate the end of process.
