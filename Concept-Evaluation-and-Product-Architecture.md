@@ -38,7 +38,7 @@ Design 02
 ![Screenshot 2025-05-12 220530](https://github.com/user-attachments/assets/704c556c-c3f6-4c63-9f1e-4387a99d1cd6)
 
 Design 03
-![image](https://github.com/user-attachments/assets/33db94fd-3b87-4c7b-baaa-ccbf26bd9507)
+![WhatsApp Image 2025-06-18 at 20 25 37_f4e05a63](https://github.com/user-attachments/assets/cc6c912a-bec8-4640-a27c-b49dd605fadc)
 
 
 
