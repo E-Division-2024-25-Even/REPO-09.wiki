@@ -12,7 +12,6 @@ Assign weights to be objectives
 | Efficient sorting       | 5       |
 
 
-![Screenshot 2025-05-12 220436](https://github.com/user-attachments/assets/83cf00ba-6cc9-434f-ae46-f659c528cf62)
 
 Pugh chart for the alternatives
 
@@ -29,7 +28,6 @@ Pugh chart for the alternatives
 | **Score (-)**            |         | 30       |        | 41    |  -20        |
 | **Total**                |         | -24      | 0        | -29      | -20     |
 
-![Screenshot 2025-05-12 220448](https://github.com/user-attachments/assets/27f67bfe-869e-4e4a-88f1-00f451137bad)
 
 Design 01 
 
