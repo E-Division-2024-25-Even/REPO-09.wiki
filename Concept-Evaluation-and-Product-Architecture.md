@@ -38,8 +38,9 @@ Design 02
 ![Screenshot 2025-05-12 220530](https://github.com/user-attachments/assets/704c556c-c3f6-4c63-9f1e-4387a99d1cd6)
 
 Design 03
+![image](https://github.com/user-attachments/assets/33db94fd-3b87-4c7b-baaa-ccbf26bd9507)
 
-![Screenshot 2025-05-12 220552](https://github.com/user-attachments/assets/41dc3990-5888-45d5-a3ea-83339333345f)
+
 
 Design 04
 
