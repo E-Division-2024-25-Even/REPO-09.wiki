@@ -1,3 +1,3 @@
 EMBODIED ENERGY CALCULATION
 
-![WhatsApp Image 2025-06-16 at 12 11 54_cd25f21c](https://github.com/user-attachments/assets/fed86f01-5e7a-4ae5-8993-750c5f8ab0bf)
+![WhatsApp Image 2025-06-19 at 09 47 01_f3a22498](https://github.com/user-attachments/assets/6b1cced6-af1d-481a-8326-d3fd4a68df32)
